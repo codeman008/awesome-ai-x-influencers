@@ -1,3 +1,7 @@
+[![English](https://img.shields.io/badge/lang-English-blue.svg)](README.md)
+[![中文](https://img.shields.io/badge/语言-中文-red.svg)](README.zh-CN.md)
+
+---
 # Awesome AI X Influencers 2026
 
 > 最值得关注的 AI 头部博主清单（X / Twitter）  
