@@ -179,10 +179,6 @@ X 是获取 AI 前沿信息最快的平台，但噪音极高。
 
 请阅读 [CONTRIBUTING.md](CONTRIBUTING.md)
 
-## 致谢
-
-- 中文清单灵感来源：[@AI_Jasonyu](https://x.com/AI_Jasonyu)
-- 补充参考：Feedspot Top 100 AI Influencers 2026
 
 ## License
 
