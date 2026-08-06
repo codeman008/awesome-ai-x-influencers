@@ -1,3 +1,5 @@
+<img width="1402" height="1122" alt="image" src="https://github.com/user-attachments/assets/aba63f93-ec77-494a-9b5c-7884f51bd193" />
+
 [![English](https://img.shields.io/badge/lang-English-blue.svg)](README.md)
 [![中文](https://img.shields.io/badge/语言-中文-red.svg)](README.zh-CN.md)
 
