@@ -1,0 +1,80 @@
+# AI Research & Technical Depth
+@karpathy
+@ylecun
+@demishassabis
+@geoffreyhinton
+@rasbt
+@fchollet
+@swyx
+@simonw
+@JeffDean
+@LilianWeng
+@ID_AA_Carmack
+@soumithchintala
+@jeremyphoward
+@goodfellow_ian
+@oriolvinyalsml
+@SchmidhuberAI
+
+# Company Leaders & Labs
+@sama
+@gdb
+@DarioAmodei
+@AndrewYNg
+@drfeifei
+@OpenAI
+@AnthropicAI
+@GoogleDeepMind
+@MetaAI
+@xai
+@nvidia
+@HuggingFace
+
+# Builders, Tools & Agents
+@alliekmiller
+@mattshumer_
+@OfficialLoganK
+@petergyang
+@theo
+@levelsio
+@vikhyatk
+@steipete
+@openclaw
+@AlexFinn
+@MatthewBerman
+@yoheinakajima
+
+# News & Commentary
+@rowancheung
+@lexfridman
+@LiorOnAI
+@GaryMarcus
+@KirkDBorne
+@Ronald_vanLoon
+@Scobleizer
+
+# Business & Startups
+@Codie_Sanchez
+@ideabrowser
+@gregisenberg
+@erikbryn
+
+# Robotics
+@JimFan
+@elonmusk
+
+# Chinese AI Influencers
+@dotey
+@op7418
+@Gorden_Sun
+@xiaohu
+@shao__meng
+@thinkingjimmy
+@goocarlos
+@AxtonLiu
+@vista8
+@lijigang
+@kaifulee
+@WaytoAGI
+@oran_ge
+@CuiMao
