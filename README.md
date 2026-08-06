@@ -177,10 +177,6 @@ Start with these 10 accounts for a balanced high-signal feed:
 
 Please read [CONTRIBUTING.md](CONTRIBUTING.md)
 
-## Credits
-
-- Original Chinese list inspiration: [@AI_Jasonyu](https://x.com/AI_Jasonyu)
-- Additional references: Feedspot Top 100 AI Influencers 2026
 
 ## License
 
