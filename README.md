@@ -53,6 +53,7 @@ Core accounts that deepen understanding of models, architectures, training, and 
 | [@goodfellow_ian](https://x.com/goodfellow_ian) | Ian Goodfellow | Inventor of GANs. Research scientist with deep contributions to generative models. |
 | [@oriolvinyalsml](https://x.com/oriolvinyalsml) | Oriol Vinyals | VP at Google DeepMind and key contributor to Gemini, AlphaStar, and other major projects. |
 | [@SchmidhuberAI](https://x.com/SchmidhuberAI) | Jürgen Schmidhuber | Pioneer of deep learning, meta-learning, and early ideas related to modern architectures. |
+| - | [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 |
 
 ### 2. AI Company Leaders & Labs
 
