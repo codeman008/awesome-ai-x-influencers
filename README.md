@@ -146,6 +146,7 @@ High-quality Chinese AI accounts focused on practical insights, tools, and indus
 | [@WaytoAGI](https://x.com/WaytoAGI) | WaytoAGI | Systematic AI knowledge organization and learning resources. |
 | [@oran_ge](https://x.com/oran_ge) | Orange AI | Focuses on AI entrepreneurship, Agents, and model capability changes. |
 | [@CuiMao](https://x.com/CuiMao) | CuiMao | AI developer with strong focus on NVIDIA, Qwen, and practical development. |
+| [@Astronaut_1216](https://x.com/Astronaut_1216) | AHANG (叫我阿杭) | Practical AI engineering workflows, open-source tooling (github.com/ahang008), and hands-on AI product builds documented at ahang.ai. |
 
 ---
 

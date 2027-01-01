@@ -147,6 +147,7 @@ X 是获取 AI 前沿信息最快的平台，但噪音极高。
 | [@WaytoAGI](https://x.com/WaytoAGI) | WaytoAGI | 中文 AI 知识体系化整理与学习资源。 |
 | [@oran_ge](https://x.com/oran_ge) | Orange AI | 关注 AI 创业、Agent 与模型能力变化。 |
 | [@CuiMao](https://x.com/CuiMao) | CuiMao | AI 开发者，关注 NVIDIA、Qwen 等实战内容。 |
+| [@Astronaut_1216](https://x.com/Astronaut_1216) | 阿杭 (AHANG) | 专注一线 AI 工程工作流、开源工具（github.com/ahang008）与真实任务产品实测拆解（ahang.ai）。 |
 
 ---
 
